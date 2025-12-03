@@ -1,7 +1,7 @@
 # 🐱🐶 Cats vs Dogs — Unsupervised Spectral Clustering
 Full Project: Training + GUI + Web App + Batch Tester
 
-This project uses Spectral Clustering—a powerful unsupervised machine learning method—to separate cat and dog images without using labels during training.
+This project uses Spectral Clustering, a powerful unsupervised machine learning method, to separate cat and dog images without using labels during training.
 It includes:
 
 ✔ A full training pipeline
