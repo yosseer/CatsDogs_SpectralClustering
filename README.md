@@ -12,10 +12,8 @@ It includes:
 <img width="1746" height="532" alt="Image" src="https://github.com/user-attachments/assets/a3ac4fbc-4dc7-4e8a-9d73-a2d4e6797df8" />
 
 ✔ A 15-image batch evaluation tool
+<img width="1742" height="871" alt="Image" src="https://github.com/user-attachments/assets/9ef4358a-ad06-41f7-8833-71105455bdda" />
 
-✔ Cluster inspection utilities
-
-✔ Clean project structure suitable for GitHub
 
 Because the learning is unsupervised, no labels guide the model.
 Clusters are later mapped to "cat" or "dog" using filenames only for evaluation—not training.
