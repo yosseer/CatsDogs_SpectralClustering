@@ -9,6 +9,7 @@ It includes:
 ✔ A Tkinter GUI for local testing
 
 ✔ A Flask web interface with upload + timing + correctness checks
+<img width="1746" height="532" alt="Image" src="https://github.com/user-attachments/assets/a3ac4fbc-4dc7-4e8a-9d73-a2d4e6797df8" />
 
 ✔ A 15-image batch evaluation tool
 
