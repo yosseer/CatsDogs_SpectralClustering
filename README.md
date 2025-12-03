@@ -173,6 +173,15 @@ CatsDogs_SpectralClustering/
 └── requirements.txt
 </pre>
 
+<h2>📖 Dataset</h2>
+<p>
+We use the dataset from the <a href="https://www.kaggle.com/competitions/dogs-vs-cats/rules" target="_blank" rel="noopener noreferrer">
+Kaggle “Dogs vs. Cats” competition
+</a> — the training images should be placed under <code>dataset/train/</code>.  
+Note: The dataset is not included in this repository.
+</p>
+
+
 <h2>📘 File-by-File Explanation</h2>
 
 <h3>🔧 src/train.py</h3>
