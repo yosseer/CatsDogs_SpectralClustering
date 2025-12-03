@@ -1,0 +1,8 @@
+numpy
+opencv-python
+scikit-learn
+joblib
+Pillow
+tk
+flask
+tensorflow>=2.10
